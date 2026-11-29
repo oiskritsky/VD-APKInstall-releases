@@ -1,7 +1,7 @@
 {
-  "version": "2.10.007",
-  "url": "https://raw.githubusercontent.com/oiskritsky/VD-APKInstall-releases/main/VD-AutoApps-2.10.007.zip",
-  "size": 36375673,
-  "sha256": "61ba1bb983f368b6c166e582947c2d6ec5c9c1a54f85ea037074ed4c979a4c7c",
-  "notes": "Приёмка машины: исправлен сбой всех автопроверок."
+  "version": "2.10.008",
+  "url": "https://raw.githubusercontent.com/oiskritsky/VD-APKInstall-releases/main/VD-AutoApps-2.10.008.zip",
+  "size": 36378540,
+  "sha256": "5d23928095c0e0072821eaf7d2e38be54f0d3d68299e3d99da8629c892ca1132",
+  "notes": "DF Mage: витрина VD Hub — плитка в стиле заводских, удаление приложений долгим нажатием"
 }
