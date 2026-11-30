@@ -1,7 +1,7 @@
 {
-  "version": "2.10.008",
-  "url": "https://raw.githubusercontent.com/oiskritsky/VD-APKInstall-releases/main/VD-AutoApps-2.10.008.zip",
-  "size": 36378540,
-  "sha256": "5d23928095c0e0072821eaf7d2e38be54f0d3d68299e3d99da8629c892ca1132",
-  "notes": "DF Mage: витрина VD Hub — плитка в стиле заводских, удаление приложений долгим нажатием"
+  "version": "2.10.009",
+  "url": "https://raw.githubusercontent.com/oiskritsky/VD-APKInstall-releases/main/VD-AutoApps-2.10.009.zip",
+  "size": 36376842,
+  "sha256": "f791e94d13389b02fc135804bfeb31ace6b2c44c96c179d00394e95a4f7b788b",
+  "notes": "Shine: витрина ставит заглушку плитки DAB — VD Hub открывается с заводского главного экрана; файлы витрины перенесены в свою папку shine (кит kits/shine)"
 }
