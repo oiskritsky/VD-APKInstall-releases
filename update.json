@@ -1,7 +1,7 @@
 {
-  "version": "2.10.009",
-  "url": "https://raw.githubusercontent.com/oiskritsky/VD-APKInstall-releases/main/VD-AutoApps-2.10.009.zip",
-  "size": 36376842,
-  "sha256": "f791e94d13389b02fc135804bfeb31ace6b2c44c96c179d00394e95a4f7b788b",
-  "notes": "Shine: витрина ставит заглушку плитки DAB — VD Hub открывается с заводского главного экрана; файлы витрины перенесены в свою папку shine (кит kits/shine)"
+  "version": "2.10.010",
+  "url": "https://raw.githubusercontent.com/oiskritsky/VD-APKInstall-releases/main/VD-AutoApps-2.10.010.zip",
+  "size": 36379490,
+  "sha256": "1b5983ca5c90331576fef0e70d0beb870d0f0803526d12fc75feaad5c845ba31",
+  "notes": "DF Mage: витрина VD Hub 1.17 — температура за бортом под плавающими кнопками; пропавшие кнопки возвращаются сами примерно за минуту, без перезагрузки; иконки и свайп заводского размера по умолчанию"
 }
