@@ -1,7 +1,7 @@
 {
-  "version": "1.0.1",
-  "url": "https://raw.githubusercontent.com/oiskritsky/VD-APKInstall-releases/main/mage-installer/VD-Mage-Installer-1.0.1.zip",
-  "size": 32027235,
-  "sha256": "53a28d712771aa05def8db940c9dec91ad3b763a98a2bc796aa89ce3ce5c2510",
-  "notes": "Окно выбора «что ставить» — то же, что в VD Auto Apps (твики по умолчанию выключены); в installer.json осталось только название точки"
+  "version": "1.0.3",
+  "url": "https://raw.githubusercontent.com/oiskritsky/VD-APKInstall-releases/main/mage-installer/VD-Mage-Installer-1.0.3.zip",
+  "size": 32868845,
+  "sha256": "9cf3e52386aabc847813b2adc211102b95ab3ba093dea115fcaa16cf2c07ef78",
+  "notes": "Витрина, клавиатура и заглушка NLP теперь приезжают с обновлением (подкладываются в df-mage); в журнале больше нет полного dumpsys; выбор устройства, честная проверка хуков"
 }
