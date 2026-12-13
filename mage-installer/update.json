@@ -1,7 +1,7 @@
 {
-  "version": "1.0.6",
-  "url": "https://raw.githubusercontent.com/oiskritsky/VD-APKInstall-releases/main/mage-installer/VD-Mage-Installer-1.0.6.zip",
-  "size": 32872224,
-  "sha256": "df71e266c468ab55d773a46ee68e505fcb92afc777fa80e22f68dc01ff6ecff1",
-  "notes": "Витрина: топливо на DF Mage — проценты щитка × бак 51 л (вместо неверных литров машины); Навигатор и Музыка — широкими плитками при любой версии VD Auto Apps"
+  "version": "1.0.7",
+  "url": "https://raw.githubusercontent.com/oiskritsky/VD-APKInstall-releases/main/mage-installer/VD-Mage-Installer-1.0.7.zip",
+  "size": 32874905,
+  "sha256": "2971bd17166e1f144d8edd2318b30f56d1d6161fce1ee14cbae100cc773220e1",
+  "notes": "При закрытии программа дожидается отправки журнала установки (до 20 секунд)"
 }
