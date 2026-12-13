@@ -1,7 +1,7 @@
 {
-  "version": "1.0.4",
-  "url": "https://raw.githubusercontent.com/oiskritsky/VD-APKInstall-releases/main/mage-installer/VD-Mage-Installer-1.0.4.zip",
-  "size": 32872394,
-  "sha256": "761b42cfc9ce319ef50d9413576d9e04503eb6a00d00f329d7feac458b2f3716",
-  "notes": "Новая витрина: плитки ужимаются под экран, часы и сводка компактнее, топливо в литрах, без запаса хода"
+  "version": "1.0.5",
+  "url": "https://raw.githubusercontent.com/oiskritsky/VD-APKInstall-releases/main/mage-installer/VD-Mage-Installer-1.0.5.zip",
+  "size": 32872115,
+  "sha256": "a956bde31e629c048f93b5464757a9beea865f9741b18904e92600dd052e81aa",
+  "notes": "Витрина: Навигатор и Музыка — широкими плитками при любой версии VD Auto Apps; топливо в литрах (бак DF Mage 51 л) вместо «0 л»"
 }
