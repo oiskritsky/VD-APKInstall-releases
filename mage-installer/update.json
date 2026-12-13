@@ -1,7 +1,7 @@
 {
-  "version": "1.0.3",
-  "url": "https://raw.githubusercontent.com/oiskritsky/VD-APKInstall-releases/main/mage-installer/VD-Mage-Installer-1.0.3.zip",
-  "size": 32868845,
-  "sha256": "9cf3e52386aabc847813b2adc211102b95ab3ba093dea115fcaa16cf2c07ef78",
-  "notes": "Витрина, клавиатура и заглушка NLP теперь приезжают с обновлением (подкладываются в df-mage); в журнале больше нет полного dumpsys; выбор устройства, честная проверка хуков"
+  "version": "1.0.4",
+  "url": "https://raw.githubusercontent.com/oiskritsky/VD-APKInstall-releases/main/mage-installer/VD-Mage-Installer-1.0.4.zip",
+  "size": 32872394,
+  "sha256": "761b42cfc9ce319ef50d9413576d9e04503eb6a00d00f329d7feac458b2f3716",
+  "notes": "Новая витрина: плитки ужимаются под экран, часы и сводка компактнее, топливо в литрах, без запаса хода"
 }
