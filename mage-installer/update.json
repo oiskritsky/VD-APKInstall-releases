@@ -1,7 +1,7 @@
 {
-  "version": "1.0.7",
-  "url": "https://raw.githubusercontent.com/oiskritsky/VD-APKInstall-releases/main/mage-installer/VD-Mage-Installer-1.0.7.zip",
-  "size": 32874905,
-  "sha256": "2971bd17166e1f144d8edd2318b30f56d1d6161fce1ee14cbae100cc773220e1",
-  "notes": "При закрытии программа дожидается отправки журнала установки (до 20 секунд)"
+  "version": "1.0.8",
+  "url": "https://raw.githubusercontent.com/oiskritsky/VD-APKInstall-releases/main/mage-installer/VD-Mage-Installer-1.0.8.zip",
+  "size": 32878917,
+  "sha256": "f42d39948186c7cd1879771856d1eff768d1d7d9c1ffa660f75507cb5a4fb540",
+  "notes": "Обновляется, как только появилась сеть, и перед каждой установкой; в конце установки проверяет плавающие кнопки и включает их снова, если пропали"
 }
