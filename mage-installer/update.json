@@ -1,7 +1,7 @@
 {
-  "version": "1.0.8",
-  "url": "https://raw.githubusercontent.com/oiskritsky/VD-APKInstall-releases/main/mage-installer/VD-Mage-Installer-1.0.8.zip",
-  "size": 32878917,
-  "sha256": "f42d39948186c7cd1879771856d1eff768d1d7d9c1ffa660f75507cb5a4fb540",
-  "notes": "Обновляется, как только появилась сеть, и перед каждой установкой; в конце установки проверяет плавающие кнопки и включает их снова, если пропали"
+  "version": "1.0.9",
+  "url": "https://raw.githubusercontent.com/oiskritsky/VD-APKInstall-releases/main/mage-installer/VD-Mage-Installer-1.0.9.zip",
+  "size": 32882986,
+  "sha256": "6b1d1a12d870c24a1b0457c8ef4a98c6a672ff487ea29b7a108372a6b96959c1",
+  "notes": "Витрина VD Hub 1.22: плитку можно убрать и вернуть, само приложение остаётся на машине; выбор главных плиток; новая плавающая кнопка"
 }
