@@ -1,7 +1,7 @@
 {
-  "version": "2.10.010",
-  "url": "https://raw.githubusercontent.com/oiskritsky/VD-APKInstall-releases/main/VD-AutoApps-2.10.010.zip",
-  "size": 36379490,
-  "sha256": "1b5983ca5c90331576fef0e70d0beb870d0f0803526d12fc75feaad5c845ba31",
-  "notes": "DF Mage: витрина VD Hub 1.17 — температура за бортом под плавающими кнопками; пропавшие кнопки возвращаются сами примерно за минуту, без перезагрузки; иконки и свайп заводского размера по умолчанию"
+  "version": "2.10.011",
+  "url": "https://raw.githubusercontent.com/oiskritsky/VD-APKInstall-releases/main/VD-AutoApps-2.10.011.zip",
+  "size": 36367047,
+  "sha256": "911faff47ec4706fc332c260be53d5e95649cd370186bbf9f491cc5bba79fa6e",
+  "notes": "DF Mage: витрина VD Hub 1.22 — главные приложения крупными плитками, меню долгим нажатием (убрать плитку, сделать главной), кнопка «назад» не пропадает после сна; Changan Q05: установка приложений за один заход; Vigo: расчёт кодов в программе; Deepal: защита приложений от удаления стала обратимой"
 }
