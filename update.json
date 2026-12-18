@@ -1,7 +1,7 @@
 {
-  "version": "2.10.012",
-  "url": "https://raw.githubusercontent.com/oiskritsky/VD-APKInstall-releases/main/VD-AutoApps-2.10.012.zip",
-  "size": 36368834,
-  "sha256": "516de724bc5efb4f873d8a2660fe95735f2f8c658b69fd5ea9536740ca5564c8",
-  "notes": "DF Mage: хуки кнопок руля и звука Алисы в окне «Установить» теперь видны на всех ПК и отмечены сразу, вместе с автозапуском после перезагрузки"
+  "version": "2.10.013",
+  "url": "https://raw.githubusercontent.com/oiskritsky/VD-APKInstall-releases/main/VD-AutoApps-2.10.013.zip",
+  "size": 36367066,
+  "sha256": "18891c3fd848719a0e0d1f83a3aa5b2b0bf298b1589ff0926ba8cb63539cb752",
+  "notes": "DF Mage: хуки кнопок руля и звука Алисы в окне «Установить» есть на всех ПК и при первом открытии отмечены, вместе с автозапуском после перезагрузки"
 }
