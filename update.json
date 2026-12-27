@@ -1,7 +1,7 @@
 {
-  "version": "2.10.014",
-  "url": "https://raw.githubusercontent.com/oiskritsky/VD-APKInstall-releases/main/VD-AutoApps-2.10.014.zip",
-  "size": 36385717,
-  "sha256": "d3cab6e580a925a9fd5885bf03cf5d89b67179caae5cc1d8512a77d44be48d81",
-  "notes": "DF Mage: вся установка идёт в одном окне до конца, без промежуточных окон и вопросов. Не отключайте кабель, пока не появится итог. Если магнитола пропала, программа дождётся её и продолжит. Приложение с другой подписью удаляется вместе с данными и ставится заново"
+  "version": "2.10.015",
+  "url": "https://raw.githubusercontent.com/oiskritsky/VD-APKInstall-releases/main/VD-AutoApps-2.10.015.zip",
+  "size": 36388098,
+  "sha256": "f60705bbd33462745b44f804b8a508fed0dd5d47e602a6ca85a4a9b9bb4b09dc",
+  "notes": "Обновления теперь приходят с нового сервера. В работе программы ничего не изменилось"
 }
